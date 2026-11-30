@@ -29,7 +29,7 @@
 %bcond_with	x264
 
 Name:		freerdp
-Version:	3.33.1
+Version:	3.34.0
 Release:	1
 Summary:	A free remote desktop protocol client
 License:	Apache License
